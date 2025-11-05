@@ -1,0 +1,3 @@
+yosys -p "read_verilog adder_synth.v; show -format dot -prefix /home/tannguyen142/OpenLane/yosys/my_project/ex_addr/adder_synth"
+dot -Tsvg /home/tannguyen142/OpenLane/yosys/my_project/ex_addr/adder_synth.dot -o /home/tannguyen142/OpenLane/yosys/my_project/ex_addr/adder_synth.svg
+dot -Tpng /home/tannguyen142/OpenLane/yosys/my_project/ex_addr/adder_synth.dot -o /home/tannguyen142/OpenLane/yosys/my_project/ex_addr/adder_synth.png

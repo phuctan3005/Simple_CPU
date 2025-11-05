@@ -1,0 +1,162 @@
+# vsim +tb -L uvm_lib -assertdebug -do {log -r /*;run -all;} -l tb.log -debugDB -voptargs=+acc -c -sv_seed 1 tb_cpu 
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# ** Note: (vsim-8611) Generating debug db.
+# 
+# ** Warning: ../rtl/cpu.v(36): (vopt-2685) [TFMPC] - Too few port connections for 'cpu_alu'.  Expected 8, found 6.
+# 
+# ** Warning: ../rtl/cpu.v(36): (vopt-2718) [TFMPC] - Missing connection for port 'G'.
+# 
+# ** Warning: ../rtl/cpu.v(36): (vopt-2718) [TFMPC] - Missing connection for port 'A'.
+# 
+# ** Warning: ../rtl/cpu.v(36): (vopt-2685) [TFMPC] - Too few port connections for 'cpu_alu'.  Expected 8, found 6.
+# 
+# ** Warning: ../rtl/cpu.v(36): (vopt-2718) [TFMPC] - Missing connection for port 'G'.
+# 
+# ** Warning: ../rtl/cpu.v(36): (vopt-2718) [TFMPC] - Missing connection for port 'A'.
+# 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading work.tb_cpu(fast)
+# Loading work.cpu(fast)
+# Loading work.register(fast)
+# Loading work.alu(fast)
+# Loading work.cla16(fast)
+# Loading work.cla4(fast)
+# Loading work.mux(fast)
+# Loading work.register_ir(fast)
+# Loading work.counter(fast)
+# Loading work.control_unit(fast)
+# ** Warning: (vsim-3017) ../rtl/cpu.v(36): [TFMPC] - Too few port connections. Expected 8, found 6.
+# 
+#         Region: /tb_cpu/uut/cpu_alu
+# ** Warning: (vsim-3722) ../rtl/cpu.v(36): [TFMPC] - Missing connection for port 'A'.
+# 
+# ** Warning: (vsim-3722) ../rtl/cpu.v(36): [TFMPC] - Missing connection for port 'G'.
+# 
+# ** Warning: (vsim-3015) ../rtl/cpu.v(98): [PCDPC] - Port size (8 or 8) does not match connection size (3) for port 'rout'. The port definition is at: ../rtl/control_unit.v(10).
+# 
+#         Region: /tb_cpu/uut/cpu_cu
+# log -r /* 
+# run -all 
+# t=0 | run=0 resetn=0 | din=0000000000000000 | bus=0000 | done=1
+# t=5000 | run=0 resetn=1 | din=0000000000000000 | bus=0000 | done=1
+# t=10000 | run=1 resetn=1 | din=0000000001000000 | bus=0000 | done=1
+# t=15000 | run=1 resetn=1 | din=0000000001000000 | bus=0000 | done=0
+# t=25000 | run=1 resetn=1 | din=0000000000001010 | bus=000a | done=1
+# t=35000 | run=1 resetn=1 | din=0000000001001000 | bus=000a | done=0
+# t=45000 | run=1 resetn=1 | din=0000000000001000 | bus=0008 | done=1
+# t=55000 | run=1 resetn=1 | din=0000000001010000 | bus=000a | done=0
+# t=65000 | run=1 resetn=1 | din=0000000000000110 | bus=0006 | done=1
+# t=75000 | run=1 resetn=1 | din=0000000001011000 | bus=000a | done=0
+# t=85000 | run=1 resetn=1 | din=0000000000000010 | bus=0002 | done=1
+# t=95000 | run=1 resetn=1 | din=0000000001100000 | bus=000a | done=0
+# t=105000 | run=1 resetn=1 | din=1111111111111111 | bus=ffff | done=1
+# t=115000 | run=1 resetn=1 | din=0000000001101000 | bus=000a | done=0
+# t=125000 | run=1 resetn=1 | din=1110111011101110 | bus=eeee | done=1
+# t=135000 | run=1 resetn=1 | din=0000000001110000 | bus=000a | done=0
+# t=145000 | run=1 resetn=1 | din=1100110011001100 | bus=cccc | done=1
+# t=155000 | run=1 resetn=1 | din=0000000001111000 | bus=000a | done=0
+# t=165000 | run=1 resetn=1 | din=1101110111011101 | bus=dddd | done=1
+# t=175000 | run=1 resetn=1 | din=0000000000111000 | bus=000a | done=0
+# t=185000 | run=0 resetn=1 | din=0000000000111000 | bus=000a | done=1
+# t=195000 | run=1 resetn=1 | din=0000000000110001 | bus=000a | done=0
+# t=205000 | run=0 resetn=1 | din=0000000000110001 | bus=0008 | done=1
+# t=215000 | run=1 resetn=1 | din=0000000000101010 | bus=000a | done=0
+# t=225000 | run=0 resetn=1 | din=0000000000101010 | bus=0006 | done=1
+# t=235000 | run=1 resetn=1 | din=0000000000100011 | bus=000a | done=0
+# t=245000 | run=0 resetn=1 | din=0000000000100011 | bus=0002 | done=1
+# t=255000 | run=1 resetn=1 | din=0000000000011111 | bus=000a | done=0
+# t=265000 | run=0 resetn=1 | din=0000000000011111 | bus=000a | done=1
+# t=275000 | run=1 resetn=1 | din=0000000000010110 | bus=000a | done=0
+# t=285000 | run=0 resetn=1 | din=0000000000010110 | bus=0008 | done=1
+# t=295000 | run=1 resetn=1 | din=0000000000001101 | bus=000a | done=0
+# t=305000 | run=0 resetn=1 | din=0000000000001101 | bus=0006 | done=1
+# t=315000 | run=1 resetn=1 | din=0000000000000100 | bus=000a | done=0
+# t=325000 | run=0 resetn=1 | din=0000000000000100 | bus=0002 | done=1
+# t=335000 | run=1 resetn=1 | din=0000000010000001 | bus=0002 | done=0
+# t=355000 | run=1 resetn=1 | din=0000000010000001 | bus=0006 | done=0
+# t=365000 | run=1 resetn=1 | din=0000000010000001 | bus=0008 | done=1
+# t=375000 | run=0 resetn=1 | din=0000000010000001 | bus=0008 | done=1
+# t=385000 | run=1 resetn=1 | din=0000000010001010 | bus=0008 | done=0
+# t=395000 | run=1 resetn=1 | din=0000000010001010 | bus=0006 | done=0
+# t=405000 | run=1 resetn=1 | din=0000000010001010 | bus=0008 | done=0
+# t=415000 | run=1 resetn=1 | din=0000000010001010 | bus=000e | done=1
+# t=425000 | run=0 resetn=1 | din=0000000010001010 | bus=0008 | done=1
+# t=435000 | run=1 resetn=1 | din=0000000010010011 | bus=0008 | done=0
+# t=455000 | run=1 resetn=1 | din=0000000010010011 | bus=000a | done=0
+# t=465000 | run=1 resetn=1 | din=0000000010010011 | bus=0012 | done=1
+# t=475000 | run=0 resetn=1 | din=0000000010010011 | bus=0008 | done=1
+# t=485000 | run=1 resetn=1 | din=0000000010011100 | bus=0008 | done=0
+# t=495000 | run=1 resetn=1 | din=0000000010011100 | bus=000a | done=0
+# t=505000 | run=1 resetn=1 | din=0000000010011100 | bus=0002 | done=0
+# t=515000 | run=1 resetn=1 | din=0000000010011100 | bus=000c | done=1
+# t=525000 | run=0 resetn=1 | din=0000000010011100 | bus=0008 | done=1
+# t=535000 | run=1 resetn=1 | din=0000000010100101 | bus=0008 | done=0
+# t=545000 | run=1 resetn=1 | din=0000000010100101 | bus=0002 | done=0
+# t=555000 | run=1 resetn=1 | din=0000000010100101 | bus=0006 | done=0
+# t=565000 | run=1 resetn=1 | din=0000000010100101 | bus=0008 | done=1
+# t=575000 | run=0 resetn=1 | din=0000000010100101 | bus=0008 | done=1
+# t=585000 | run=1 resetn=1 | din=0000000010101110 | bus=0008 | done=0
+# t=595000 | run=1 resetn=1 | din=0000000010101110 | bus=0006 | done=0
+# t=605000 | run=1 resetn=1 | din=0000000010101110 | bus=0008 | done=0
+# t=615000 | run=1 resetn=1 | din=0000000010101110 | bus=000e | done=1
+# t=625000 | run=0 resetn=1 | din=0000000010101110 | bus=0008 | done=1
+# t=635000 | run=1 resetn=1 | din=0000000010110111 | bus=0008 | done=0
+# t=655000 | run=1 resetn=1 | din=0000000010110111 | bus=000a | done=0
+# t=665000 | run=1 resetn=1 | din=0000000010110111 | bus=0012 | done=1
+# t=675000 | run=0 resetn=1 | din=0000000010110111 | bus=0008 | done=1
+# t=685000 | run=1 resetn=1 | din=0000000010111000 | bus=0008 | done=0
+# t=695000 | run=1 resetn=1 | din=0000000010111000 | bus=000a | done=0
+# t=705000 | run=1 resetn=1 | din=0000000010111000 | bus=0008 | done=0
+# t=715000 | run=1 resetn=1 | din=0000000010111000 | bus=0012 | done=1
+# t=725000 | run=0 resetn=1 | din=0000000010111000 | bus=0008 | done=1
+# t=735000 | run=1 resetn=1 | din=0000000011111110 | bus=0008 | done=0
+# t=745000 | run=1 resetn=1 | din=0000000011111110 | bus=0012 | done=0
+# t=765000 | run=1 resetn=1 | din=0000000011111110 | bus=0000 | done=1
+# t=775000 | run=0 resetn=1 | din=0000000011111110 | bus=0008 | done=1
+# t=785000 | run=1 resetn=1 | din=0000000011110101 | bus=0008 | done=0
+# t=795000 | run=1 resetn=1 | din=0000000011110101 | bus=0012 | done=0
+# t=805000 | run=1 resetn=1 | din=0000000011110101 | bus=000e | done=0
+# t=815000 | run=1 resetn=1 | din=0000000011110101 | bus=0004 | done=1
+# t=825000 | run=0 resetn=1 | din=0000000011110101 | bus=0008 | done=1
+# t=835000 | run=1 resetn=1 | din=0000000011101100 | bus=0008 | done=0
+# t=845000 | run=1 resetn=1 | din=0000000011101100 | bus=000e | done=0
+# t=855000 | run=1 resetn=1 | din=0000000011101100 | bus=0008 | done=0
+# t=865000 | run=1 resetn=1 | din=0000000011101100 | bus=0006 | done=1
+# t=875000 | run=0 resetn=1 | din=0000000011101100 | bus=0008 | done=1
+# t=885000 | run=1 resetn=1 | din=0000000011011100 | bus=0008 | done=0
+# t=895000 | run=1 resetn=1 | din=0000000011011100 | bus=000c | done=0
+# t=905000 | run=1 resetn=1 | din=0000000011011100 | bus=0008 | done=0
+# t=915000 | run=1 resetn=1 | din=0000000011011100 | bus=0004 | done=1
+# t=925000 | run=0 resetn=1 | din=0000000011011100 | bus=0008 | done=1
+# t=935000 | run=1 resetn=1 | din=0000000011100011 | bus=0008 | done=0
+# t=955000 | run=1 resetn=1 | din=0000000011100011 | bus=0004 | done=0
+# t=965000 | run=1 resetn=1 | din=0000000011100011 | bus=0004 | done=1
+# t=975000 | run=0 resetn=1 | din=0000000011100011 | bus=0008 | done=1
+# t=985000 | run=1 resetn=1 | din=0000000011010011 | bus=0008 | done=0
+# t=995000 | run=1 resetn=1 | din=0000000011010011 | bus=0012 | done=0
+# t=1005000 | run=1 resetn=1 | din=0000000011010011 | bus=0004 | done=0
+# t=1015000 | run=1 resetn=1 | din=0000000011010011 | bus=000e | done=1
+# t=1025000 | run=0 resetn=1 | din=0000000011010011 | bus=0008 | done=1
+# t=1035000 | run=1 resetn=1 | din=0000000011001000 | bus=0008 | done=0
+# t=1045000 | run=1 resetn=1 | din=0000000011001000 | bus=000e | done=0
+# t=1055000 | run=1 resetn=1 | din=0000000011001000 | bus=0008 | done=0
+# t=1065000 | run=1 resetn=1 | din=0000000011001000 | bus=0006 | done=1
+# t=1075000 | run=0 resetn=1 | din=0000000011001000 | bus=0008 | done=1
+# t=1085000 | run=1 resetn=1 | din=0000000011000001 | bus=0008 | done=0
+# t=1105000 | run=1 resetn=1 | din=0000000011000001 | bus=0006 | done=0
+# t=1115000 | run=1 resetn=1 | din=0000000011000001 | bus=0002 | done=1
+# t=1125000 | run=0 resetn=1 | din=0000000011000001 | bus=0002 | done=1
+# CPU simulation done !
+# ** Note: $finish    : ../tb/tb_cpu.v(50)
+#    Time: 1335 ns  Iteration: 0  Instance: /tb_cpu

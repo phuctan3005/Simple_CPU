@@ -1,0 +1,27 @@
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# vsim -L uvm -do {add wave vsim:/tb_cpu/*; radix -unsigned} -i -view vsim.wlf 
+# vsim.wlf opened as dataset "vsim"
+# add wave vsim:/tb_cpu/* 
+#  radix -unsigned 
+# unsigned
+add wave -position insertpoint vsim:/tb_cpu/add/*
+add wave -position insertpoint  \
+vsim:/tb_cpu/uut/cpu_alu/ain \
+vsim:/tb_cpu/uut/cpu_alu/gin \
+vsim:/tb_cpu/uut/cpu_alu/sub \
+vsim:/tb_cpu/uut/cpu_alu/buswires \
+vsim:/tb_cpu/uut/cpu_alu/aluout \
+vsim:/tb_cpu/uut/cpu_alu/A \
+vsim:/tb_cpu/uut/cpu_alu/G \
+vsim:/tb_cpu/uut/cpu_alu/B_in \
+vsim:/tb_cpu/uut/cpu_alu/Sum \
+vsim:/tb_cpu/uut/cpu_alu/Cout

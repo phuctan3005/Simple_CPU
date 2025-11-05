@@ -1,0 +1,1386 @@
+$date
+	Fri Oct 10 00:07:19 2025
+$end
+$version
+	QuestaSim Version 10.2c
+$end
+$timescale
+	1ps
+$end
+
+$scope module tb_cpu $end
+$var reg 1 ! clock $end
+$var reg 1 " resetn $end
+$var reg 1 # run $end
+$var reg 16 $ din [15:0] $end
+$var wire 1 % bus [15] $end
+$var wire 1 & bus [14] $end
+$var wire 1 ' bus [13] $end
+$var wire 1 ( bus [12] $end
+$var wire 1 ) bus [11] $end
+$var wire 1 * bus [10] $end
+$var wire 1 + bus [9] $end
+$var wire 1 , bus [8] $end
+$var wire 1 - bus [7] $end
+$var wire 1 . bus [6] $end
+$var wire 1 / bus [5] $end
+$var wire 1 0 bus [4] $end
+$var wire 1 1 bus [3] $end
+$var wire 1 2 bus [2] $end
+$var wire 1 3 bus [1] $end
+$var wire 1 4 bus [0] $end
+$var wire 1 5 done $end
+
+$scope module uut $end
+$var wire 1 6 clock $end
+$var wire 1 7 resetn $end
+$var wire 1 8 run $end
+$var wire 1 9 din [15] $end
+$var wire 1 : din [14] $end
+$var wire 1 ; din [13] $end
+$var wire 1 < din [12] $end
+$var wire 1 = din [11] $end
+$var wire 1 > din [10] $end
+$var wire 1 ? din [9] $end
+$var wire 1 @ din [8] $end
+$var wire 1 A din [7] $end
+$var wire 1 B din [6] $end
+$var wire 1 C din [5] $end
+$var wire 1 D din [4] $end
+$var wire 1 E din [3] $end
+$var wire 1 F din [2] $end
+$var wire 1 G din [1] $end
+$var wire 1 H din [0] $end
+$var reg 16 I bus [15:0] $end
+$var reg 1 J done $end
+$var wire 1 K buswires [15] $end
+$var wire 1 L buswires [14] $end
+$var wire 1 M buswires [13] $end
+$var wire 1 N buswires [12] $end
+$var wire 1 O buswires [11] $end
+$var wire 1 P buswires [10] $end
+$var wire 1 Q buswires [9] $end
+$var wire 1 R buswires [8] $end
+$var wire 1 S buswires [7] $end
+$var wire 1 T buswires [6] $end
+$var wire 1 U buswires [5] $end
+$var wire 1 V buswires [4] $end
+$var wire 1 W buswires [3] $end
+$var wire 1 X buswires [2] $end
+$var wire 1 Y buswires [1] $end
+$var wire 1 Z buswires [0] $end
+$var wire 1 [ rin [7] $end
+$var wire 1 \ rin [6] $end
+$var wire 1 ] rin [5] $end
+$var wire 1 ^ rin [4] $end
+$var wire 1 _ rin [3] $end
+$var wire 1 ` rin [2] $end
+$var wire 1 a rin [1] $end
+$var wire 1 b rin [0] $end
+$var wire 1 c r $end
+$var wire 1 d ain $end
+$var wire 1 e gin $end
+$var wire 1 f sub $end
+$var wire 1 g aluout [15] $end
+$var wire 1 h aluout [14] $end
+$var wire 1 i aluout [13] $end
+$var wire 1 j aluout [12] $end
+$var wire 1 k aluout [11] $end
+$var wire 1 l aluout [10] $end
+$var wire 1 m aluout [9] $end
+$var wire 1 n aluout [8] $end
+$var wire 1 o aluout [7] $end
+$var wire 1 p aluout [6] $end
+$var wire 1 q aluout [5] $end
+$var wire 1 r aluout [4] $end
+$var wire 1 s aluout [3] $end
+$var wire 1 t aluout [2] $end
+$var wire 1 u aluout [1] $end
+$var wire 1 v aluout [0] $end
+$var wire 1 w rout [2] $end
+$var wire 1 x rout [1] $end
+$var wire 1 y rout [0] $end
+$var wire 1 z din_en $end
+$var wire 1 { gout $end
+$var wire 1 | ir_en $end
+$var wire 1 } ir [8] $end
+$var wire 1 ~ ir [7] $end
+$var wire 1 !! ir [6] $end
+$var wire 1 "! ir [5] $end
+$var wire 1 #! ir [4] $end
+$var wire 1 $! ir [3] $end
+$var wire 1 %! ir [2] $end
+$var wire 1 &! ir [1] $end
+$var wire 1 '! ir [0] $end
+$var wire 1 (! state [1] $end
+$var wire 1 )! state [0] $end
+$var wire 1 *! clear $end
+$var wire 1 +! done_wire $end
+
+$scope begin genblk1[7] $end
+$var parameter 32 ,! i $end
+
+$scope module cpu_register $end
+$var wire 1 [ r_in $end
+$var wire 1 6 clock $end
+$var wire 1 K buswires [15] $end
+$var wire 1 L buswires [14] $end
+$var wire 1 M buswires [13] $end
+$var wire 1 N buswires [12] $end
+$var wire 1 O buswires [11] $end
+$var wire 1 P buswires [10] $end
+$var wire 1 Q buswires [9] $end
+$var wire 1 R buswires [8] $end
+$var wire 1 S buswires [7] $end
+$var wire 1 T buswires [6] $end
+$var wire 1 U buswires [5] $end
+$var wire 1 V buswires [4] $end
+$var wire 1 W buswires [3] $end
+$var wire 1 X buswires [2] $end
+$var wire 1 Y buswires [1] $end
+$var wire 1 Z buswires [0] $end
+$var reg 16 -! r [15:0] $end
+$upscope $end
+$upscope $end
+
+$scope begin genblk1[6] $end
+$var parameter 32 .! i $end
+
+$scope module cpu_register $end
+$var wire 1 \ r_in $end
+$var wire 1 6 clock $end
+$var wire 1 K buswires [15] $end
+$var wire 1 L buswires [14] $end
+$var wire 1 M buswires [13] $end
+$var wire 1 N buswires [12] $end
+$var wire 1 O buswires [11] $end
+$var wire 1 P buswires [10] $end
+$var wire 1 Q buswires [9] $end
+$var wire 1 R buswires [8] $end
+$var wire 1 S buswires [7] $end
+$var wire 1 T buswires [6] $end
+$var wire 1 U buswires [5] $end
+$var wire 1 V buswires [4] $end
+$var wire 1 W buswires [3] $end
+$var wire 1 X buswires [2] $end
+$var wire 1 Y buswires [1] $end
+$var wire 1 Z buswires [0] $end
+$var reg 16 /! r [15:0] $end
+$upscope $end
+$upscope $end
+
+$scope begin genblk1[5] $end
+$var parameter 32 0! i $end
+
+$scope module cpu_register $end
+$var wire 1 ] r_in $end
+$var wire 1 6 clock $end
+$var wire 1 K buswires [15] $end
+$var wire 1 L buswires [14] $end
+$var wire 1 M buswires [13] $end
+$var wire 1 N buswires [12] $end
+$var wire 1 O buswires [11] $end
+$var wire 1 P buswires [10] $end
+$var wire 1 Q buswires [9] $end
+$var wire 1 R buswires [8] $end
+$var wire 1 S buswires [7] $end
+$var wire 1 T buswires [6] $end
+$var wire 1 U buswires [5] $end
+$var wire 1 V buswires [4] $end
+$var wire 1 W buswires [3] $end
+$var wire 1 X buswires [2] $end
+$var wire 1 Y buswires [1] $end
+$var wire 1 Z buswires [0] $end
+$var reg 16 1! r [15:0] $end
+$upscope $end
+$upscope $end
+
+$scope begin genblk1[4] $end
+$var parameter 32 2! i $end
+
+$scope module cpu_register $end
+$var wire 1 ^ r_in $end
+$var wire 1 6 clock $end
+$var wire 1 K buswires [15] $end
+$var wire 1 L buswires [14] $end
+$var wire 1 M buswires [13] $end
+$var wire 1 N buswires [12] $end
+$var wire 1 O buswires [11] $end
+$var wire 1 P buswires [10] $end
+$var wire 1 Q buswires [9] $end
+$var wire 1 R buswires [8] $end
+$var wire 1 S buswires [7] $end
+$var wire 1 T buswires [6] $end
+$var wire 1 U buswires [5] $end
+$var wire 1 V buswires [4] $end
+$var wire 1 W buswires [3] $end
+$var wire 1 X buswires [2] $end
+$var wire 1 Y buswires [1] $end
+$var wire 1 Z buswires [0] $end
+$var reg 16 3! r [15:0] $end
+$upscope $end
+$upscope $end
+
+$scope begin genblk1[3] $end
+$var parameter 32 4! i $end
+
+$scope module cpu_register $end
+$var wire 1 _ r_in $end
+$var wire 1 6 clock $end
+$var wire 1 K buswires [15] $end
+$var wire 1 L buswires [14] $end
+$var wire 1 M buswires [13] $end
+$var wire 1 N buswires [12] $end
+$var wire 1 O buswires [11] $end
+$var wire 1 P buswires [10] $end
+$var wire 1 Q buswires [9] $end
+$var wire 1 R buswires [8] $end
+$var wire 1 S buswires [7] $end
+$var wire 1 T buswires [6] $end
+$var wire 1 U buswires [5] $end
+$var wire 1 V buswires [4] $end
+$var wire 1 W buswires [3] $end
+$var wire 1 X buswires [2] $end
+$var wire 1 Y buswires [1] $end
+$var wire 1 Z buswires [0] $end
+$var reg 16 5! r [15:0] $end
+$upscope $end
+$upscope $end
+
+$scope begin genblk1[2] $end
+$var parameter 32 6! i $end
+
+$scope module cpu_register $end
+$var wire 1 ` r_in $end
+$var wire 1 6 clock $end
+$var wire 1 K buswires [15] $end
+$var wire 1 L buswires [14] $end
+$var wire 1 M buswires [13] $end
+$var wire 1 N buswires [12] $end
+$var wire 1 O buswires [11] $end
+$var wire 1 P buswires [10] $end
+$var wire 1 Q buswires [9] $end
+$var wire 1 R buswires [8] $end
+$var wire 1 S buswires [7] $end
+$var wire 1 T buswires [6] $end
+$var wire 1 U buswires [5] $end
+$var wire 1 V buswires [4] $end
+$var wire 1 W buswires [3] $end
+$var wire 1 X buswires [2] $end
+$var wire 1 Y buswires [1] $end
+$var wire 1 Z buswires [0] $end
+$var reg 16 7! r [15:0] $end
+$upscope $end
+$upscope $end
+
+$scope begin genblk1[1] $end
+$var parameter 32 8! i $end
+
+$scope module cpu_register $end
+$var wire 1 a r_in $end
+$var wire 1 6 clock $end
+$var wire 1 K buswires [15] $end
+$var wire 1 L buswires [14] $end
+$var wire 1 M buswires [13] $end
+$var wire 1 N buswires [12] $end
+$var wire 1 O buswires [11] $end
+$var wire 1 P buswires [10] $end
+$var wire 1 Q buswires [9] $end
+$var wire 1 R buswires [8] $end
+$var wire 1 S buswires [7] $end
+$var wire 1 T buswires [6] $end
+$var wire 1 U buswires [5] $end
+$var wire 1 V buswires [4] $end
+$var wire 1 W buswires [3] $end
+$var wire 1 X buswires [2] $end
+$var wire 1 Y buswires [1] $end
+$var wire 1 Z buswires [0] $end
+$var reg 16 9! r [15:0] $end
+$upscope $end
+$upscope $end
+
+$scope begin genblk1[0] $end
+$var parameter 32 :! i $end
+
+$scope module cpu_register $end
+$var wire 1 b r_in $end
+$var wire 1 6 clock $end
+$var wire 1 K buswires [15] $end
+$var wire 1 L buswires [14] $end
+$var wire 1 M buswires [13] $end
+$var wire 1 N buswires [12] $end
+$var wire 1 O buswires [11] $end
+$var wire 1 P buswires [10] $end
+$var wire 1 Q buswires [9] $end
+$var wire 1 R buswires [8] $end
+$var wire 1 S buswires [7] $end
+$var wire 1 T buswires [6] $end
+$var wire 1 U buswires [5] $end
+$var wire 1 V buswires [4] $end
+$var wire 1 W buswires [3] $end
+$var wire 1 X buswires [2] $end
+$var wire 1 Y buswires [1] $end
+$var wire 1 Z buswires [0] $end
+$var reg 16 ;! r [15:0] $end
+$upscope $end
+$upscope $end
+
+$scope module cpu_alu $end
+$var wire 1 6 clock $end
+$var wire 1 d ain $end
+$var wire 1 e gin $end
+$var wire 1 f sub $end
+$var wire 1 K buswires [15] $end
+$var wire 1 L buswires [14] $end
+$var wire 1 M buswires [13] $end
+$var wire 1 N buswires [12] $end
+$var wire 1 O buswires [11] $end
+$var wire 1 P buswires [10] $end
+$var wire 1 Q buswires [9] $end
+$var wire 1 R buswires [8] $end
+$var wire 1 S buswires [7] $end
+$var wire 1 T buswires [6] $end
+$var wire 1 U buswires [5] $end
+$var wire 1 V buswires [4] $end
+$var wire 1 W buswires [3] $end
+$var wire 1 X buswires [2] $end
+$var wire 1 Y buswires [1] $end
+$var wire 1 Z buswires [0] $end
+$var reg 16 <! aluout [15:0] $end
+$var reg 16 =! A [15:0] $end
+$var reg 16 >! G [15:0] $end
+$upscope $end
+
+$scope module cpu_mux $end
+$var wire 1 ?! r0 [15] $end
+$var wire 1 @! r0 [14] $end
+$var wire 1 A! r0 [13] $end
+$var wire 1 B! r0 [12] $end
+$var wire 1 C! r0 [11] $end
+$var wire 1 D! r0 [10] $end
+$var wire 1 E! r0 [9] $end
+$var wire 1 F! r0 [8] $end
+$var wire 1 G! r0 [7] $end
+$var wire 1 H! r0 [6] $end
+$var wire 1 I! r0 [5] $end
+$var wire 1 J! r0 [4] $end
+$var wire 1 K! r0 [3] $end
+$var wire 1 L! r0 [2] $end
+$var wire 1 M! r0 [1] $end
+$var wire 1 N! r0 [0] $end
+$var wire 1 O! r1 [15] $end
+$var wire 1 P! r1 [14] $end
+$var wire 1 Q! r1 [13] $end
+$var wire 1 R! r1 [12] $end
+$var wire 1 S! r1 [11] $end
+$var wire 1 T! r1 [10] $end
+$var wire 1 U! r1 [9] $end
+$var wire 1 V! r1 [8] $end
+$var wire 1 W! r1 [7] $end
+$var wire 1 X! r1 [6] $end
+$var wire 1 Y! r1 [5] $end
+$var wire 1 Z! r1 [4] $end
+$var wire 1 [! r1 [3] $end
+$var wire 1 \! r1 [2] $end
+$var wire 1 ]! r1 [1] $end
+$var wire 1 ^! r1 [0] $end
+$var wire 1 _! r2 [15] $end
+$var wire 1 `! r2 [14] $end
+$var wire 1 a! r2 [13] $end
+$var wire 1 b! r2 [12] $end
+$var wire 1 c! r2 [11] $end
+$var wire 1 d! r2 [10] $end
+$var wire 1 e! r2 [9] $end
+$var wire 1 f! r2 [8] $end
+$var wire 1 g! r2 [7] $end
+$var wire 1 h! r2 [6] $end
+$var wire 1 i! r2 [5] $end
+$var wire 1 j! r2 [4] $end
+$var wire 1 k! r2 [3] $end
+$var wire 1 l! r2 [2] $end
+$var wire 1 m! r2 [1] $end
+$var wire 1 n! r2 [0] $end
+$var wire 1 o! r3 [15] $end
+$var wire 1 p! r3 [14] $end
+$var wire 1 q! r3 [13] $end
+$var wire 1 r! r3 [12] $end
+$var wire 1 s! r3 [11] $end
+$var wire 1 t! r3 [10] $end
+$var wire 1 u! r3 [9] $end
+$var wire 1 v! r3 [8] $end
+$var wire 1 w! r3 [7] $end
+$var wire 1 x! r3 [6] $end
+$var wire 1 y! r3 [5] $end
+$var wire 1 z! r3 [4] $end
+$var wire 1 {! r3 [3] $end
+$var wire 1 |! r3 [2] $end
+$var wire 1 }! r3 [1] $end
+$var wire 1 ~! r3 [0] $end
+$var wire 1 !" r4 [15] $end
+$var wire 1 "" r4 [14] $end
+$var wire 1 #" r4 [13] $end
+$var wire 1 $" r4 [12] $end
+$var wire 1 %" r4 [11] $end
+$var wire 1 &" r4 [10] $end
+$var wire 1 '" r4 [9] $end
+$var wire 1 (" r4 [8] $end
+$var wire 1 )" r4 [7] $end
+$var wire 1 *" r4 [6] $end
+$var wire 1 +" r4 [5] $end
+$var wire 1 ," r4 [4] $end
+$var wire 1 -" r4 [3] $end
+$var wire 1 ." r4 [2] $end
+$var wire 1 /" r4 [1] $end
+$var wire 1 0" r4 [0] $end
+$var wire 1 1" r5 [15] $end
+$var wire 1 2" r5 [14] $end
+$var wire 1 3" r5 [13] $end
+$var wire 1 4" r5 [12] $end
+$var wire 1 5" r5 [11] $end
+$var wire 1 6" r5 [10] $end
+$var wire 1 7" r5 [9] $end
+$var wire 1 8" r5 [8] $end
+$var wire 1 9" r5 [7] $end
+$var wire 1 :" r5 [6] $end
+$var wire 1 ;" r5 [5] $end
+$var wire 1 <" r5 [4] $end
+$var wire 1 =" r5 [3] $end
+$var wire 1 >" r5 [2] $end
+$var wire 1 ?" r5 [1] $end
+$var wire 1 @" r5 [0] $end
+$var wire 1 A" r6 [15] $end
+$var wire 1 B" r6 [14] $end
+$var wire 1 C" r6 [13] $end
+$var wire 1 D" r6 [12] $end
+$var wire 1 E" r6 [11] $end
+$var wire 1 F" r6 [10] $end
+$var wire 1 G" r6 [9] $end
+$var wire 1 H" r6 [8] $end
+$var wire 1 I" r6 [7] $end
+$var wire 1 J" r6 [6] $end
+$var wire 1 K" r6 [5] $end
+$var wire 1 L" r6 [4] $end
+$var wire 1 M" r6 [3] $end
+$var wire 1 N" r6 [2] $end
+$var wire 1 O" r6 [1] $end
+$var wire 1 P" r6 [0] $end
+$var wire 1 Q" r7 [15] $end
+$var wire 1 R" r7 [14] $end
+$var wire 1 S" r7 [13] $end
+$var wire 1 T" r7 [12] $end
+$var wire 1 U" r7 [11] $end
+$var wire 1 V" r7 [10] $end
+$var wire 1 W" r7 [9] $end
+$var wire 1 X" r7 [8] $end
+$var wire 1 Y" r7 [7] $end
+$var wire 1 Z" r7 [6] $end
+$var wire 1 [" r7 [5] $end
+$var wire 1 \" r7 [4] $end
+$var wire 1 ]" r7 [3] $end
+$var wire 1 ^" r7 [2] $end
+$var wire 1 _" r7 [1] $end
+$var wire 1 c r7 [0] $end
+$var wire 1 9 din [15] $end
+$var wire 1 : din [14] $end
+$var wire 1 ; din [13] $end
+$var wire 1 < din [12] $end
+$var wire 1 = din [11] $end
+$var wire 1 > din [10] $end
+$var wire 1 ? din [9] $end
+$var wire 1 @ din [8] $end
+$var wire 1 A din [7] $end
+$var wire 1 B din [6] $end
+$var wire 1 C din [5] $end
+$var wire 1 D din [4] $end
+$var wire 1 E din [3] $end
+$var wire 1 F din [2] $end
+$var wire 1 G din [1] $end
+$var wire 1 H din [0] $end
+$var wire 1 g aluout [15] $end
+$var wire 1 h aluout [14] $end
+$var wire 1 i aluout [13] $end
+$var wire 1 j aluout [12] $end
+$var wire 1 k aluout [11] $end
+$var wire 1 l aluout [10] $end
+$var wire 1 m aluout [9] $end
+$var wire 1 n aluout [8] $end
+$var wire 1 o aluout [7] $end
+$var wire 1 p aluout [6] $end
+$var wire 1 q aluout [5] $end
+$var wire 1 r aluout [4] $end
+$var wire 1 s aluout [3] $end
+$var wire 1 t aluout [2] $end
+$var wire 1 u aluout [1] $end
+$var wire 1 v aluout [0] $end
+$var wire 1 w rout [2] $end
+$var wire 1 x rout [1] $end
+$var wire 1 y rout [0] $end
+$var wire 1 z din_en $end
+$var wire 1 { gout $end
+$var reg 16 `" buswires [15:0] $end
+$upscope $end
+
+$scope module cpu_ir $end
+$var wire 1 | r_in $end
+$var wire 1 6 clock $end
+$var wire 1 9 buswires [15] $end
+$var wire 1 : buswires [14] $end
+$var wire 1 ; buswires [13] $end
+$var wire 1 < buswires [12] $end
+$var wire 1 = buswires [11] $end
+$var wire 1 > buswires [10] $end
+$var wire 1 ? buswires [9] $end
+$var wire 1 @ buswires [8] $end
+$var wire 1 A buswires [7] $end
+$var wire 1 B buswires [6] $end
+$var wire 1 C buswires [5] $end
+$var wire 1 D buswires [4] $end
+$var wire 1 E buswires [3] $end
+$var wire 1 F buswires [2] $end
+$var wire 1 G buswires [1] $end
+$var wire 1 H buswires [0] $end
+$var reg 9 a" r [8:0] $end
+$upscope $end
+
+$scope module cpu_counter $end
+$var wire 1 *! clear $end
+$var wire 1 6 clock $end
+$var reg 2 b" state [1:0] $end
+$upscope $end
+
+$scope module cpu_cu $end
+$var wire 1 8 run $end
+$var wire 1 7 resetn $end
+$var wire 1 } ir [8] $end
+$var wire 1 ~ ir [7] $end
+$var wire 1 !! ir [6] $end
+$var wire 1 "! ir [5] $end
+$var wire 1 #! ir [4] $end
+$var wire 1 $! ir [3] $end
+$var wire 1 %! ir [2] $end
+$var wire 1 &! ir [1] $end
+$var wire 1 '! ir [0] $end
+$var wire 1 (! state [1] $end
+$var wire 1 )! state [0] $end
+$var reg 1 c" ain $end
+$var reg 1 d" gin $end
+$var reg 1 e" sub $end
+$var reg 8 f" rin [7:0] $end
+$var reg 8 g" rout [7:0] $end
+$var reg 1 h" gout $end
+$var reg 1 i" din_en $end
+$var reg 1 j" ir_en $end
+$var reg 1 k" clear $end
+$var reg 1 l" done $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0"
+0#
+b0 $
+b0 I
+1J
+b0 ;!
+b0 9!
+b0 7!
+b0 5!
+b0 3!
+b0 1!
+b0 /!
+b0 -!
+bx <!
+bx =!
+bx >!
+b0 `"
+b0 a"
+bx b"
+0c"
+0d"
+0e"
+b0 f"
+b0 g"
+0h"
+0i"
+0j"
+1k"
+1l"
+b0 :!
+b1 8!
+b10 6!
+b11 4!
+b100 2!
+b101 0!
+b110 .!
+b111 ,!
+04
+03
+02
+01
+00
+0/
+0.
+0-
+0,
+0+
+0*
+0)
+0(
+0'
+0&
+0%
+15
+0Z
+0Y
+0X
+0W
+0V
+0U
+0T
+0S
+0R
+0Q
+0P
+0O
+0N
+0M
+0L
+0K
+0b
+0a
+0`
+0_
+0^
+0]
+0\
+0[
+0c
+0_"
+0^"
+0]"
+0\"
+0["
+0Z"
+0Y"
+0X"
+0W"
+0V"
+0U"
+0T"
+0S"
+0R"
+0Q"
+0P"
+0O"
+0N"
+0M"
+0L"
+0K"
+0J"
+0I"
+0H"
+0G"
+0F"
+0E"
+0D"
+0C"
+0B"
+0A"
+0@"
+0?"
+0>"
+0="
+0<"
+0;"
+0:"
+09"
+08"
+07"
+06"
+05"
+04"
+03"
+02"
+01"
+00"
+0/"
+0."
+0-"
+0,"
+0+"
+0*"
+0)"
+0("
+0'"
+0&"
+0%"
+0$"
+0#"
+0""
+0!"
+0~!
+0}!
+0|!
+0{!
+0z!
+0y!
+0x!
+0w!
+0v!
+0u!
+0t!
+0s!
+0r!
+0q!
+0p!
+0o!
+0n!
+0m!
+0l!
+0k!
+0j!
+0i!
+0h!
+0g!
+0f!
+0e!
+0d!
+0c!
+0b!
+0a!
+0`!
+0_!
+0^!
+0]!
+0\!
+0[!
+0Z!
+0Y!
+0X!
+0W!
+0V!
+0U!
+0T!
+0S!
+0R!
+0Q!
+0P!
+0O!
+0N!
+0M!
+0L!
+0K!
+0J!
+0I!
+0H!
+0G!
+0F!
+0E!
+0D!
+0C!
+0B!
+0A!
+0@!
+0?!
+0d
+0e
+0f
+xv
+xu
+xt
+xs
+xr
+xq
+xp
+xo
+xn
+xm
+xl
+xk
+xj
+xi
+xh
+xg
+0y
+0x
+0w
+0z
+0{
+0|
+0'!
+0&!
+0%!
+0$!
+0#!
+0"!
+0!!
+0~
+0}
+x)!
+x(!
+1*!
+1+!
+0H
+0G
+0F
+0E
+0D
+0C
+0B
+0A
+0@
+0?
+0>
+0=
+0<
+0;
+0:
+09
+08
+07
+06
+$end
+#5000
+1!
+16
+b0 b"
+0)!
+0(!
+1j"
+1|
+0j"
+0|
+#10000
+0!
+06
+#15000
+1!
+16
+#20000
+1"
+b100100000 $
+1#
+0!
+17
+1C
+1@
+18
+06
+1j"
+1|
+0j"
+0k"
+0l"
+0|
+0*!
+0+!
+0J
+05
+#25000
+1!
+16
+b1 b"
+1)!
+1k"
+1l"
+0k"
+0l"
+b1 f"
+1k"
+1l"
+1*!
+1+!
+1b
+1J
+15
+#30000
+0#
+0!
+08
+06
+b0 f"
+b1 f"
+#35000
+1!
+16
+b0 b"
+0)!
+1j"
+1|
+b0 f"
+0j"
+0b
+0|
+#40000
+0!
+06
+#45000
+1!
+16
+#50000
+0!
+06
+#55000
+1!
+16
+#60000
+0!
+06
+#65000
+1!
+16
+#70000
+0!
+06
+#75000
+1!
+16
+#80000
+0!
+06
+#85000
+1!
+16
+#90000
+0!
+06
+#95000
+1!
+16
+#100000
+0!
+06
+#105000
+1!
+16
+#110000
+0!
+06
+#115000
+1!
+16
+#120000
+0!
+06
+#125000
+1!
+16
+#130000
+b1001000 $
+1#
+0!
+1E
+0C
+1B
+0@
+18
+06
+1j"
+1|
+0j"
+0k"
+0l"
+0|
+0*!
+0+!
+0J
+05
+#135000
+1!
+16
+b1 b"
+1)!
+1k"
+1l"
+0k"
+0l"
+b1 f"
+1k"
+1l"
+1*!
+1+!
+1b
+1J
+15
+#140000
+0#
+0!
+08
+06
+b0 f"
+b1 f"
+#145000
+1!
+16
+b0 b"
+0)!
+1j"
+1|
+b0 f"
+0j"
+0b
+0|
+#150000
+0!
+06
+#155000
+1!
+16
+#160000
+0!
+06
+#165000
+1!
+16
+#170000
+0!
+06
+#175000
+1!
+16
+#180000
+0!
+06
+#185000
+1!
+16
+#190000
+0!
+06
+#195000
+1!
+16
+#200000
+0!
+06
+#205000
+1!
+16
+#210000
+0!
+06
+#215000
+1!
+16
+#220000
+0!
+06
+#225000
+1!
+16
+#230000
+0!
+06
+#235000
+1!
+16
+#240000
+b1001101000 $
+1#
+0!
+1C
+1?
+18
+06
+1j"
+1|
+0j"
+0k"
+0l"
+0|
+0*!
+0+!
+0J
+05
+#245000
+1!
+16
+b1 b"
+1)!
+1k"
+1l"
+0k"
+0l"
+b1 f"
+1k"
+1l"
+1*!
+1+!
+1b
+1J
+15
+#250000
+0#
+0!
+08
+06
+b0 f"
+b1 f"
+#255000
+1!
+16
+b0 b"
+0)!
+1j"
+1|
+b0 f"
+0j"
+0b
+0|
+#260000
+0!
+06
+#265000
+1!
+16
+#270000
+0!
+06
+#275000
+1!
+16
+#280000
+0!
+06
+#285000
+1!
+16
+#290000
+0!
+06
+#295000
+1!
+16
+#300000
+0!
+06
+#305000
+1!
+16
+#310000
+0!
+06
+#315000
+1!
+16
+#320000
+0!
+06
+#325000
+1!
+16
+#330000
+0!
+06
+#335000
+1!
+16
+#340000
+0!
+06
+#345000
+1!
+16
+#350000
+0!
+06
+#355000
+1!
+16
+#360000
+0!
+06
+#365000
+1!
+16
+#370000
+0!
+06
+#375000
+1!
+16
+#380000
+0!
+06
+#385000
+1!
+16
+#390000
+0!
+06
+#395000
+1!
+16
+#400000
+b1110001100 $
+1#
+0!
+1F
+0C
+0B
+1A
+1@
+18
+06
+1j"
+1|
+0j"
+0k"
+0l"
+0|
+0*!
+0+!
+0J
+05
+#405000
+1!
+16
+b1 b"
+1)!
+1k"
+1l"
+0k"
+0l"
+b1 f"
+1k"
+1l"
+1*!
+1+!
+1b
+1J
+15
+#410000
+0#
+0!
+08
+06
+b0 f"
+b1 f"
+#415000
+1!
+16
+b0 b"
+0)!
+1j"
+1|
+b0 f"
+0j"
+0b
+0|
+#420000
+0!
+06
+#425000
+1!
+16
+#430000
+0!
+06
+#435000
+1!
+16
+#440000
+0!
+06
+#445000
+1!
+16
+#450000
+0!
+06
+#455000
+1!
+16
+#460000
+0!
+06
+#465000
+1!
+16
+#470000
+0!
+06
+#475000
+1!
+16
+#480000
+0!
+06
+#485000
+1!
+16
+#490000
+0!
+06
+#495000
+1!
+16
+#500000
+0!
+06
+#505000
+1!
+16
+#510000
+0!
+06
+#515000
+1!
+16
+#520000
+0!
+06
+#525000
+1!
+16
+#530000
+0!
+06
+#535000
+1!
+16
+#540000
+0!
+06
+#545000
+1!
+16
+#550000
+0!
+06
+#555000
+1!
+16
+#560000
+0!
+06
+#565000
+1!
+16
+#570000
+0!
+06
+#575000
+1!
+16
+#580000
+0!
+06
+#585000
+1!
+16
+#590000
+0!
+06
+#595000
+1!
+16
+#600000
+0!
+06
+#605000
+1!
+16

@@ -1,0 +1,21 @@
+QuestaSim-64 vlog 10.2c Compiler 2013.07 Jul 19 2013
+vlog.exe -sv +incdir+E:\FPT\QUESTA\verilog_src\uvm_1_1d\src -f compile.f -l compile.log 
+-- Compiling module register
+-- Compiling module register_ir
+-- Compiling module mux
+-- Compiling module cla4
+-- Compiling module cla16
+-- Compiling module alu
+-- Compiling module counter
+-- Compiling module control_unit
+-- Compiling module cpu
+-- Compiling module tb_rg
+-- Compiling module tb_mux
+-- Compiling module tb_alu
+-- Compiling module tb_cpu
+
+Top level modules:
+	tb_rg
+	tb_mux
+	tb_alu
+	tb_cpu

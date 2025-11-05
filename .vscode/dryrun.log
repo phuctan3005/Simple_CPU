@@ -1,0 +1,6 @@
+make.exe --dry-run --always-make --keep-going --print-directory
+make.exe: Entering directory `e:/IP_CORE/CPU_THAY_DONG'
+make.exe: Leaving directory `e:/IP_CORE/CPU_THAY_DONG'
+ 
+make.exe: *** No targets specified and no makefile found.  Stop.
+
